@@ -168,6 +168,23 @@ a {
   transform: translateY(-7px) rotate(-45deg);
 }
 
+.menu-open .menu-toggle,
+.menu-open .site-header.scrolled .menu-toggle {
+  /* Keeps the active menu button visible above the dark mobile overlay. */
+  position: fixed;
+  top: 16px;
+  right: 16px;
+  z-index: 40;
+  background: var(--gold);
+  box-shadow: 0 16px 36px rgba(0, 0, 0, 0.28);
+}
+
+.menu-open .menu-toggle span,
+.menu-open .site-header.scrolled .menu-toggle span {
+  /* Forces a clear X icon even when the header has switched to scrolled colors. */
+  background: var(--ink);
+}
+
 .hero {
   /* Full-screen restaurant intro with image background and content overlay. */
   position: relative;
